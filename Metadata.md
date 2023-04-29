@@ -14,12 +14,22 @@ Title Page Date: date as written on title page of chapbook. Retaining roman nume
 Date as stated in item's home archive entry.
 ## DateCert
 Date Certainty: degree of certainty in CatalogedDate. Three options are verified (date on title page and in catalog match), specified (no date on title page, specific date listed in catalog), and circa (not date on title page, ca or date range listed in catalog).
+## MapDate
+Mapped Date: the date in year-month-day format as required by the GIS software. Month and day have been supplied as January 1st.
 ## TPCity
 Title Page City: city where printed or sold as written on title page of chapbook. If multiple, listed in printed order and separated by semicolon.
 ## LocationFromImprint
 Any other location information like street address listed on title page for bookseller or printer. If multiple, listed in printed order and separated by semicolon.
 ## CatalogedCity
 City as stated in item's home archive entry. If multiple, listed in printed order and separated by semicolon.
+## RegularizedStreetAddress
+This is a combination of the LocationFromImprint and CatalogedCity formatted as a modern street address (house number street, city). If either  metadata element has multiple entries, the first city and location will be used. 
+## GeoCodeAddress
+Geocoded Address: the street address used and produced by the batch geocoder from [LocalFocus](https://geocode.localfocus.nl/). This may have been modernized or updated in the data cleaning process to properly reflect the historical address on a modern map.
+## GeoLat
+Geocoded Latitude: The latitude coordinate provided by the geocoder.
+## GeoLong
+Geocoded Longitude: The longitude coordinate provided by the geocoder.
 ## LicenseStatement
 Any statement of licensing as stated on title page. 
 ## Registration
